@@ -2,7 +2,28 @@
 
 ## [Unreleased]
 
-**24 / 39 minor entries** <!-- pending-tally -->
+**24 / 40 minor entries** <!-- pending-tally -->
+
+### DEPLOY: feat/migrate-team-family · 20261130-191915Z
+
+The specialists now load under their new plugin names, `dkj-specialists-*`, and the specialists folder
+moved from `.claude/specialists/` to `.dkj/dkj-specialists/`. Nothing changes in what the app does.
+
+**Score:** 1
+
+#### What makes this deploy extra special
+
+N/A -- nobody who uses this app can see it; it changes how the specialists load in this repo only.
+
+**Score:** N/A
+
+#### Pull Request
+
+Migrate to the dkj-specialists team-family names (dkj-marketplace #4618)
+
+[PR #304](https://github.com/DKJ-Solutions/dkj-maplestory-classic-mesowise/pull/304)
+
+---
 
 ### DEPLOY: fix/301-triage-labels · 20261119-121211Z
 
