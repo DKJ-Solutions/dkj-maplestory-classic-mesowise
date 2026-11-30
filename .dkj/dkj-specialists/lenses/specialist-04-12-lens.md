@@ -5,7 +5,7 @@ group: 04
 
 # 04-12 · repo lens
 
-> Repo lens alongside portable domain guide for specialist 04-12 in `dkj-subagents-alpha` plugin.
+> Repo lens alongside portable domain guide for specialist 04-12 in `dkj-specialists-alpha` plugin.
 > The agent definition reads it automatically; only repo-specific matters belong here.
 
 ## Specific to this repo

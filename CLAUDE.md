@@ -3,4 +3,4 @@
 @~/.claude/plugins/marketplaces/dkj-marketplace/plugins/dkj-repo-workflow/CLAUDE.md
 @~/.claude/plugins/marketplaces/dkj-marketplace/plugins/dkj-repo-workflow/extensions/dkj-repo-workflow-dkj/CLAUDE.md
 
-@.claude/specialists/SPECIALISTS.md
+@.dkj/dkj-specialists/SPECIALISTS.md

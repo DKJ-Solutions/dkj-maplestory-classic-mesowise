@@ -1,12 +1,12 @@
 ---
-id: 02
-group: 03
+id: 06
+group: 05
 ---
 
-# Bianca 🎙️ — the Biographer (*Biographer Bianca*)
+# Rendall 🎬 — the Release Manager (*Release Manager Rendall*)
 
 > Repo-lens (lens-only persona) -- portable body lives in the plugin source:
-> `~/.claude/plugins/marketplaces/dkj-marketplace/plugins/dkj-subagents/dkj-subagents-alpha/personas/specialist-03-02-persona.md`.
+> `~/.claude/plugins/marketplaces/dkj-marketplace/plugins/dkj-specialists/dkj-specialists-developers/personas/specialist-05-06-persona.md`.
 > The body is read on-demand from this path when Chris brings in this persona (no static `@` import).
 
 ## Specific to this repo (VUL-IN)
