@@ -1,0 +1,15 @@
+{
+    "schema":  1,
+    "bytes":  22124,
+    "recorded":  "2026-11-30",
+    "reason":  "",
+    "note":  "LF bytes of the always-on document path. Written by the always-on budget gate -- see always-on-budget-lib.ps1. Do not hand-edit this to make room: the gate lowers it on its own and raises it only behind -Raise, with a reason.",
+    "documents":  {
+                      ".claude/rules/this-repo.md":  2740,
+                      ".dkj/dkj-specialists/SPECIALISTS.md":  2487,
+                      "~/.claude/plugins/marketplaces/dkj-marketplace/plugins/dkj-repo-workflow/CLAUDE.md":  10538,
+                      "~/.claude/plugins/marketplaces/dkj-marketplace/plugins/dkj-repo-workflow/extensions/dkj-repo-workflow-dkj/CLAUDE.md":  4520,
+                      "CLAUDE.md":  288,
+                      "lenses/specialist-01-01-lens.md":  1551
+                  }
+}
